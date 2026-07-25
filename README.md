@@ -4,7 +4,7 @@
 ---
 
 ### 👨‍🎓 About Me
-- 🎓 **Department of Artificial Intelligence and Data Science** 
+- 🎓 Currently purshing bachelor degree of **Department of Artificial Intelligence and Data Science** 
 - 🌱 Currently learning **Python & Django**
 - 💻 Passionate about **Data Analysis** and **Web Development**
 - 🤝 Interested in **Web Development, Data Analysis**
