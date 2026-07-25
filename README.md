@@ -4,7 +4,7 @@
 ---
 
 ### 👨‍🎓 About Me
-- 🎓 B.Tech 3rd year student, **Department of AI & Data Science**
+- 🎓 **Department of Artificial Intelligence and Data Science** 
 - 🌱 Currently learning **Python & Django**
 - 💻 Passionate about **Data Analysis** and **Web Development**
 - 🤝 Interested in **Web Development, Data Analysis**
